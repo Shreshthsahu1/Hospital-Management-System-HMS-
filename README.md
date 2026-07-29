@@ -1,4 +1,4 @@
-# Hospital Management System
+# Hospital Management System 🏥
 
 ## Description
 The Hospital Management System is a web-based application designed to streamline the management of hospital operations. It provides an integrated platform for managing patients, doctors, appointments, prescriptions, and receptionists. Built using Django, this system ensures efficient and secure handling of hospital data.
